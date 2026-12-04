@@ -157,7 +157,7 @@ fun MainMenu(){
                                         Row(modifier = Modifier.padding(2.dp), verticalAlignment = Alignment.CenterVertically) {
                                             Checkbox(
                                                 checked = shrooms,
-                                                onCheckedChange = {shrooms=it;if(cheeze){rub+=80}else{rub-=80}},
+                                                onCheckedChange = {shrooms=it;if(shrooms){rub+=80}else{rub-=80}},
                                                 modifier = Modifier,
                                             )
                                             Text("Грибы")
@@ -166,7 +166,7 @@ fun MainMenu(){
                                         Row(modifier = Modifier.padding(2.dp), verticalAlignment = Alignment.CenterVertically) {
                                             Checkbox(
                                                 checked = bacon,
-                                                onCheckedChange = {bacon=it;if(cheeze){rub+=150}else{rub-=150}},
+                                                onCheckedChange = {bacon=it;if(bacon){rub+=150}else{rub-=150}},
                                                 modifier = Modifier,
                                             )
                                             Text("Бекон")
